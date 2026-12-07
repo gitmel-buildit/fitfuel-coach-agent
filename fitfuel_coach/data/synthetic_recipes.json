@@ -1,0 +1,289 @@
+[
+  {
+    "recipe_id": "rec_greek_yogurt_power_bowl",
+    "name": "High-Protein Greek Yogurt & Whey Crunch Bowl",
+    "meal_type": "breakfast",
+    "prep_minutes": 5,
+    "calories": 420,
+    "protein_g": 44,
+    "carbs_g": 38,
+    "fat_g": 9,
+    "allergens": ["dairy", "tree_nuts"],
+    "diet_tags": ["vegetarian", "gluten_free", "no_cook"],
+    "estimated_cost_usd": 4.25,
+    "ingredients": [
+      {"name": "0% Greek yogurt", "quantity": "250g", "allergen": "dairy"},
+      {"name": "vanilla whey isolate", "quantity": "1 scoop (30g)", "allergen": "dairy"},
+      {"name": "blueberries", "quantity": "80g", "allergen": null},
+      {"name": "sliced almonds", "quantity": "15g", "allergen": "tree_nuts"},
+      {"name": "chia seeds", "quantity": "10g", "allergen": null}
+    ],
+    "steps": [
+      "Whisk whey isolate into Greek yogurt until smooth.",
+      "Top with blueberries, sliced almonds, and chia seeds."
+    ]
+  },
+  {
+    "recipe_id": "rec_egg_white_cottage_scramble",
+    "name": "10-Minute Egg White & Cottage Cheese Toast",
+    "meal_type": "breakfast",
+    "prep_minutes": 10,
+    "calories": 455,
+    "protein_g": 42,
+    "carbs_g": 36,
+    "fat_g": 13,
+    "allergens": ["eggs", "dairy", "gluten"],
+    "diet_tags": ["vegetarian", "one_pan"],
+    "estimated_cost_usd": 3.80,
+    "ingredients": [
+      {"name": "liquid egg whites", "quantity": "200ml", "allergen": "eggs"},
+      {"name": "whole eggs", "quantity": "2 large", "allergen": "eggs"},
+      {"name": "low-fat cottage cheese", "quantity": "100g", "allergen": "dairy"},
+      {"name": "baby spinach", "quantity": "50g", "allergen": null},
+      {"name": "sourdough toast", "quantity": "2 slices", "allergen": "gluten"}
+    ],
+    "steps": [
+      "Whisk eggs, egg whites, and cottage cheese with pinch of salt and pepper.",
+      "Wilt spinach in a non-stick pan for 1 minute, add egg mix, scramble 4 minutes.",
+      "Serve hot over toasted sourdough."
+    ]
+  },
+  {
+    "recipe_id": "rec_smoked_salmon_rice_bowl",
+    "name": "No-Cook Smoked Salmon & Edamame Rice Bowl",
+    "meal_type": "lunch",
+    "prep_minutes": 8,
+    "calories": 540,
+    "protein_g": 41,
+    "carbs_g": 56,
+    "fat_g": 15,
+    "allergens": ["fish", "soy", "sesame"],
+    "diet_tags": ["pescatarian", "dairy_free", "gluten_free", "no_cook"],
+    "estimated_cost_usd": 6.90,
+    "ingredients": [
+      {"name": "microwave jasmine rice pouch", "quantity": "180g", "allergen": null},
+      {"name": "smoked salmon", "quantity": "140g", "allergen": "fish"},
+      {"name": "shelled edamame", "quantity": "100g", "allergen": "soy"},
+      {"name": "cucumber", "quantity": "80g", "allergen": null},
+      {"name": "toasted sesame dressing", "quantity": "15ml", "allergen": "sesame"}
+    ],
+    "steps": [
+      "Microwave rice pouch for 90 seconds and transfer to a bowl.",
+      "Layer smoked salmon, thawed edamame, and sliced cucumber.",
+      "Drizzle with sesame dressing and serve."
+    ]
+  },
+  {
+    "recipe_id": "rec_turkey_taco_skillet",
+    "name": "15-Minute Lean Turkey Taco Skillet",
+    "meal_type": "dinner",
+    "prep_minutes": 15,
+    "calories": 560,
+    "protein_g": 52,
+    "carbs_g": 48,
+    "fat_g": 14,
+    "allergens": [],
+    "diet_tags": ["dairy_free", "gluten_free", "one_pan", "meal_prep_friendly"],
+    "estimated_cost_usd": 5.40,
+    "ingredients": [
+      {"name": "93% lean ground turkey", "quantity": "200g", "allergen": null},
+      {"name": "black beans (canned, rinsed)", "quantity": "130g", "allergen": null},
+      {"name": "salsa verde", "quantity": "60g", "allergen": null},
+      {"name": "bell pepper", "quantity": "100g", "allergen": null},
+      {"name": "pre-cooked brown rice", "quantity": "120g", "allergen": null}
+    ],
+    "steps": [
+      "Brown lean ground turkey with taco spices in a skillet for 7 minutes.",
+      "Stir in diced bell pepper, rinsed black beans, salsa verde, and pre-cooked rice.",
+      "Simmer 5 minutes until piping hot."
+    ]
+  },
+  {
+    "recipe_id": "rec_airfryer_paprika_chicken",
+    "name": "Air-Fryer Smoked Paprika Chicken & Crispy Potatoes",
+    "meal_type": "dinner",
+    "prep_minutes": 18,
+    "calories": 610,
+    "protein_g": 56,
+    "carbs_g": 60,
+    "fat_g": 13,
+    "allergens": [],
+    "diet_tags": ["dairy_free", "gluten_free", "air_fryer", "high_carb_training_day"],
+    "estimated_cost_usd": 5.80,
+    "ingredients": [
+      {"name": "chicken breast", "quantity": "220g", "allergen": null},
+      {"name": "baby potatoes", "quantity": "250g", "allergen": null},
+      {"name": "olive oil spray", "quantity": "10ml", "allergen": null},
+      {"name": "green beans", "quantity": "120g", "allergen": null},
+      {"name": "smoked paprika & garlic rub", "quantity": "10g", "allergen": null}
+    ],
+    "steps": [
+      "Cube chicken breast and halve baby potatoes; toss with olive oil spray and rub.",
+      "Air-fry at 200C for 14 minutes, adding green beans for the final 5 minutes."
+    ]
+  },
+  {
+    "recipe_id": "rec_crispy_tofu_edamame_stirfry",
+    "name": "15-Minute High-Protein Tofu & Edamame Stir-Fry",
+    "meal_type": "dinner",
+    "prep_minutes": 15,
+    "calories": 530,
+    "protein_g": 42,
+    "carbs_g": 44,
+    "fat_g": 18,
+    "allergens": ["soy", "sesame"],
+    "diet_tags": ["vegan", "vegetarian", "dairy_free", "gluten_free", "one_pan"],
+    "estimated_cost_usd": 4.90,
+    "ingredients": [
+      {"name": "extra-firm high-protein tofu", "quantity": "220g", "allergen": "soy"},
+      {"name": "shelled edamame", "quantity": "100g", "allergen": "soy"},
+      {"name": "frozen stir-fry broccoli mix", "quantity": "180g", "allergen": null},
+      {"name": "tamari sauce", "quantity": "20ml", "allergen": "soy"},
+      {"name": "sesame oil", "quantity": "5ml", "allergen": "sesame"}
+    ],
+    "steps": [
+      "Cube tofu and sear in a hot pan with sesame oil for 6 minutes.",
+      "Add stir-fry vegetables, edamame, and tamari; cook 6 minutes on high heat."
+    ]
+  },
+  {
+    "recipe_id": "rec_tuna_avocado_wrap",
+    "name": "7-Minute Mediterranean Tuna & High-Protein Wrap",
+    "meal_type": "lunch",
+    "prep_minutes": 7,
+    "calories": 470,
+    "protein_g": 46,
+    "carbs_g": 34,
+    "fat_g": 14,
+    "allergens": ["fish", "gluten"],
+    "diet_tags": ["pescatarian", "dairy_free", "no_cook"],
+    "estimated_cost_usd": 4.50,
+    "ingredients": [
+      {"name": "canned skipjack tuna in water", "quantity": "160g drained", "allergen": "fish"},
+      {"name": "high-protein tortilla wrap", "quantity": "1 large", "allergen": "gluten"},
+      {"name": "avocado", "quantity": "60g", "allergen": null},
+      {"name": "cherry tomatoes", "quantity": "80g", "allergen": null},
+      {"name": "lemon juice & herbs", "quantity": "15ml", "allergen": null}
+    ],
+    "steps": [
+      "Mash avocado with drained tuna, lemon juice, and herbs.",
+      "Spread over high-protein wrap with halved cherry tomatoes, roll tightly."
+    ]
+  },
+  {
+    "recipe_id": "rec_garlic_shrimp_chickpea_pasta",
+    "name": "14-Minute Garlic Shrimp & Chickpea Pasta",
+    "meal_type": "dinner",
+    "prep_minutes": 14,
+    "calories": 580,
+    "protein_g": 54,
+    "carbs_g": 58,
+    "fat_g": 11,
+    "allergens": ["shellfish"],
+    "diet_tags": ["pescatarian", "dairy_free", "gluten_free", "high_carb_training_day"],
+    "estimated_cost_usd": 7.20,
+    "ingredients": [
+      {"name": "peeled raw shrimp", "quantity": "200g", "allergen": "shellfish"},
+      {"name": "chickpea pasta", "quantity": "90g dry", "allergen": null},
+      {"name": "cherry tomatoes", "quantity": "100g", "allergen": null},
+      {"name": "garlic olive oil", "quantity": "10ml", "allergen": null},
+      {"name": "baby spinach", "quantity": "60g", "allergen": null}
+    ],
+    "steps": [
+      "Boil chickpea pasta for 8 minutes and drain.",
+      "Saute shrimp with garlic oil and cherry tomatoes for 4 minutes, toss with pasta and spinach."
+    ]
+  },
+  {
+    "recipe_id": "rec_chicken_pesto_quinoa_bowl",
+    "name": "12-Minute Rotisserie Chicken & Quinoa Power Bowl",
+    "meal_type": "lunch",
+    "prep_minutes": 12,
+    "calories": 550,
+    "protein_g": 49,
+    "carbs_g": 46,
+    "fat_g": 16,
+    "allergens": ["dairy", "tree_nuts"],
+    "diet_tags": ["gluten_free", "meal_prep_friendly"],
+    "estimated_cost_usd": 5.95,
+    "ingredients": [
+      {"name": "rotisserie chicken breast (shredded)", "quantity": "180g", "allergen": null},
+      {"name": "microwave quinoa pouch", "quantity": "150g", "allergen": null},
+      {"name": "basil pesto", "quantity": "20g", "allergen": "tree_nuts"},
+      {"name": "parmesan shavings", "quantity": "15g", "allergen": "dairy"},
+      {"name": "arugula & cucumber", "quantity": "90g", "allergen": null}
+    ],
+    "steps": [
+      "Heat quinoa pouch for 90 seconds.",
+      "Toss warm quinoa with shredded chicken, pesto, arugula, cucumber, and parmesan."
+    ]
+  },
+  {
+    "recipe_id": "rec_pea_protein_overnight_oats",
+    "name": "5-Minute Chocolate Pea-Protein Overnight Oats",
+    "meal_type": "breakfast",
+    "prep_minutes": 5,
+    "calories": 440,
+    "protein_g": 36,
+    "carbs_g": 50,
+    "fat_g": 10,
+    "allergens": [],
+    "diet_tags": ["vegan", "vegetarian", "dairy_free", "gluten_free", "no_cook", "meal_prep_friendly"],
+    "estimated_cost_usd": 3.10,
+    "ingredients": [
+      {"name": "certified gluten-free rolled oats", "quantity": "60g", "allergen": null},
+      {"name": "chocolate pea protein powder", "quantity": "35g", "allergen": null},
+      {"name": "unsweetened oat milk", "quantity": "240ml", "allergen": null},
+      {"name": "chia seeds", "quantity": "10g", "allergen": null},
+      {"name": "banana", "quantity": "70g", "allergen": null}
+    ],
+    "steps": [
+      "Shake oats, pea protein, chia seeds, and oat milk in a jar.",
+      "Chill at least 2 hours or overnight; top with sliced banana."
+    ]
+  },
+  {
+    "recipe_id": "rec_cottage_cheese_berry_snack",
+    "name": "3-Minute Savory or Sweet Cottage Cheese Protein Cup",
+    "meal_type": "snack",
+    "prep_minutes": 3,
+    "calories": 260,
+    "protein_g": 32,
+    "carbs_g": 18,
+    "fat_g": 5,
+    "allergens": ["dairy"],
+    "diet_tags": ["vegetarian", "gluten_free", "no_cook"],
+    "estimated_cost_usd": 2.60,
+    "ingredients": [
+      {"name": "low-fat cottage cheese", "quantity": "250g", "allergen": "dairy"},
+      {"name": "strawberries", "quantity": "100g", "allergen": null},
+      {"name": "cinnamon & pumpkin seeds", "quantity": "10g", "allergen": null}
+    ],
+    "steps": [
+      "Scoop cottage cheese into a bowl and top with sliced strawberries and pumpkin seeds."
+    ]
+  },
+  {
+    "recipe_id": "rec_seared_beef_broccoli_bowls",
+    "name": "20-Minute Lean Sirloin & Broccoli Rice Bowl",
+    "meal_type": "dinner",
+    "prep_minutes": 20,
+    "calories": 620,
+    "protein_g": 55,
+    "carbs_g": 54,
+    "fat_g": 17,
+    "allergens": ["soy"],
+    "diet_tags": ["dairy_free", "gluten_free", "one_pan", "high_carb_training_day"],
+    "estimated_cost_usd": 7.50,
+    "ingredients": [
+      {"name": "lean sirloin steak strips", "quantity": "200g", "allergen": null},
+      {"name": "broccoli florets", "quantity": "180g", "allergen": null},
+      {"name": "microwave jasmine rice pouch", "quantity": "180g", "allergen": null},
+      {"name": "low-sodium tamari & ginger glaze", "quantity": "25ml", "allergen": "soy"}
+    ],
+    "steps": [
+      "Sear sirloin strips in a hot skillet for 4 minutes; remove to plate.",
+      "Steam-fry broccoli 5 minutes, return beef with glaze, serve over heated rice."
+    ]
+  }
+]

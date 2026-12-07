@@ -1,0 +1,9 @@
+# Copy to terraform.tfvars locally (never commit real project IDs or secrets)
+project_id             = "your-gcp-sandbox-project-id"
+region                 = "us-central1"
+service_name           = "fitfuel-coach-agent"
+container_image        = "us-central1-docker.pkg.dev/your-gcp-sandbox-project-id/fitfuel-coach-agent/fitfuel-coach-agent:latest"
+fast_model             = "gemini-flash-latest"
+planning_model         = "gemini-pro-latest"
+enable_cloud_dlp       = true
+vertex_agent_engine_id = ""
